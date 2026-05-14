@@ -1,5 +1,9 @@
 # hash-bench-dsi
 
+> Part of the **[hash-bench](https://github.com/dmang-dev/hash-bench)**
+> cross-platform suite — the same hash-algorithm sources timed natively
+> on seven Nintendo consoles (NES · GB/GBC · GBA · NDS · DSi · 3DS · N64).
+
 DSi-enhanced **Nintendo DSi / DSi XL / 2DS / 3DS-family** hashing-
 algorithm benchmark. Identical algorithm set and code to the sibling
 [`hash-bench-nds`](https://github.com/dmang-dev/hash-bench-nds) (32 algorithms, dual-screen
